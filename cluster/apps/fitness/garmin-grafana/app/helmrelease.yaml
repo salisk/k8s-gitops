@@ -38,7 +38,7 @@ spec:
           app:
             image:
               repository: docker.io/thisisarpanghosh/garmin-fetch-data
-              tag: latest@sha256:c7d235d3ee92fb67d8179e32b1bb8ed5dd62969510f5c4010d96738bf88528e8
+              tag: latest@sha256:fe3124b1e460addcea60376d4fd8b6cd539104bb286fb0871412808fb1b2df58
             env:
               # Points to existing InfluxDB v2 (v1 compat API) in data namespace
               INFLUXDB_HOST: influxdb-influxdb2.data.svc.cluster.local
