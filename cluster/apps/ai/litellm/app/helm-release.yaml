@@ -41,7 +41,7 @@ spec:
           app:
             image:
               repository: ghcr.io/berriai/litellm
-              tag: 1.112.0@sha256:7e26f198655a9c3f5e920a3de3f99cb6a12d8e9ace2fa6259a95909f1f208dcd
+              tag: 1.113.3@sha256:64fa7b0363586fbf7bb4498d602cc41fe1b9419d2dda0851a3ff269ff11a3dbb
             args:
               - --config=/app/config.yaml
             env:
