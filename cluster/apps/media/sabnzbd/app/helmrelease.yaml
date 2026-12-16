@@ -34,6 +34,7 @@ spec:
             env:
               TZ: ${TIMEZONE}
               SABNZBD__PORT: &port 80
+              SABNZBD__VERIFY_XFF_HEADER: "1"
               # SABNZBD__API_KEY:
               # SABNZBD__NZB_KEY:
               SABNZBD__HOST_WHITELIST_ENTRIES: >-
