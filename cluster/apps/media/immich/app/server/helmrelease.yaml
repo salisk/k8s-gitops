@@ -101,6 +101,13 @@ spec:
             namespace: kube-system
             sectionName: https
     persistence:
+      cache:
+        enabled: true
+        existingClaim: immich-server-cache-v1
+        advancedMounts:
+          immich-server:
+            app:
+              - path: /cache
       library:
         enabled: true
         existingClaim: nfs-immich-pvc-v2
