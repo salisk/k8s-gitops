@@ -28,7 +28,7 @@ spec:
           app:
             image:
               repository: ghcr.io/n8n-io/n8n
-              tag: 3.3.0@sha256:029e72dc0339b126fb922c8caf386f2f9bfb1417a1fa7508089df2e855b90b64
+              tag: 3.8.2@sha256:8a9a8078a143bbd0ef31110b55d3cd4c3733fab5b475e18c36bca11b29974278
             env:
               TZ: ${TIMEZONE}
               GENERIC_TIMEZONE: ${TIMEZONE}
