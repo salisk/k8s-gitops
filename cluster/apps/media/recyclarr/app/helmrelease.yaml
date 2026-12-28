@@ -44,13 +44,13 @@ spec:
           app:
             image:
               repository: ghcr.io/recyclarr/recyclarr
-              tag: 8.8.1
+              tag: 9.3.0
             env:
               TZ: ${TIMEZONE}
               RADARR_API_KEY: ${RADARR_API_KEY}
               SONARR_API_KEY: ${SONARR_API_KEY}
               RECYCLARR_DATA_DIR: /tmp
-            args: ["sync"]
+            args: ["recyclarr", "sync"]
             resources:
               requests:
                 cpu: 10m
