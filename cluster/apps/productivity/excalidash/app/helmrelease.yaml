@@ -30,7 +30,7 @@ spec:
           backend:
             image:
               repository: zimengxiong/excalidash-backend
-              tag: 0.7.0@sha256:f0160bc2b28d24e8ec4ab8d07eeaea357e4c524e983b1fbf6f712503ca5fe17f
+              tag: 0.8.0@sha256:ce802547c47a65dbd6184513cb0d04f7e9216cb17120f68e350cf6cb6f412fbf
             env:
               DATABASE_PROVIDER: postgresql
               PORT: &backendPort 8000
@@ -83,7 +83,7 @@ spec:
           frontend:
             image:
               repository: zimengxiong/excalidash-frontend
-              tag: 0.7.0@sha256:c528f96807a20d865f15a99938833a49a0611ed0fd9913c571b8a5303b420641
+              tag: 0.8.0@sha256:73309deaf8006bca9c0e6e8783233b6c19a64dbc5d5fe74b9867f9eca0ad049a
             env:
               BACKEND_URL: localhost:8000
             probes:
