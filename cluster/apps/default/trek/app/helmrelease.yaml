@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: docker.io/mauriceboe/trek
-              tag: 5.3.0
+              tag: 5.3.1
             args:
               - sh
               - -c
