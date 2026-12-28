@@ -42,7 +42,7 @@ spec:
           app:
             image:
               repository: docker.io/ghostfolio/ghostfolio
-              tag: 3.105.0@sha256:c45fbc17a17ef0ba0fc35235a2947620ad8801d916229fda172b2a1bad6f9dc3
+              tag: 3.110.1@sha256:701d6a72eae71960f340da9af250f792eee19dcd8b0397e6977ca899de5e29e3
             env:
               NODE_ENV: production
               REDIS_HOST: dragonfly.data.svc.cluster.local
