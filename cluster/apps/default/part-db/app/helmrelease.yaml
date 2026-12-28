@@ -38,7 +38,7 @@ spec:
           app:
             image:
               repository: docker.io/jbtronics/part-db1
-              tag: v2.22.0@sha256:84bd653e1ece463b74864f83653dfe37933aab810c415e1cb5d0e1f76d8b44e6
+              tag: v2.22.5@sha256:9dcdf6da71e5c16767ad19f8687acef9365eb1624408034b1cffd2836368e8db
             env:
               APP_ENV: docker
               DB_AUTOMIGRATE: "true"
