@@ -34,6 +34,7 @@ spec:
               tag: v5.0.0@sha256:96b653d693a644ef3d6daae5705b363df7db859ba0cc9c486467ee0c96262dec
             env:
               CACHE_DIR: /cache
+              CWA_WEB_WORKERS: 1
               # Skips/soft fail on privileged actions that shouldn't exist anyways
               NETWORK_SHARE_MODE: true
               S6_YES_I_WANT_A_WORLD_WRITABLE_RUN_BECAUSE_KUBERNETES: 1
@@ -75,7 +76,7 @@ spec:
                 cpu: 50m
                 memory: 200Mi
               limits:
-                memory: 600Mi
+                memory: 2Gi
     service:
       app:
         controller: *app
