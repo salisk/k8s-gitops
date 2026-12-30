@@ -26,7 +26,7 @@ ports:
     port: 5188
 endpoints:
   - addresses:
-      - "192.168.30.60"
+      - "${MINI_IP_ADDRESS}"
     conditions:
       ready: true
 ---
